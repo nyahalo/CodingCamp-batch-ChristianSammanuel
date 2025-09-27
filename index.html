@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Website</title>
+</head>
+
+<body onload="setWelcomeName()">
+
+  <div class="header">
+    <img class="logo" src="img/download.png" alt="Logo revou" style="height:40px;">
+    <nav class="nav-bar">
+      <button class="nav-button" onclick="scrollToSection('home')">Home</button>
+      <button class="nav-button" onclick="scrollToSection('profile')">Our Profile</button>
+      <button class="nav-button" onclick="scrollToSection('portofolio')">Portofolio</button>
+      <button class="nav-button" onclick="scrollToSection('contact')">Message</button>
+    </nav>
+  </div>
+
+
+  <div class="introduction" id="home">
+    <h1 class="title">
+      Hi <span id="welcome-name"></span>, Welcome To Our Website<br>
+      <span class="subtitle">We are glad to have you here.</span>
+    </h1>
+    <img class="img-intro" src="img/691314 (1).png" alt="emilia">
+  </div>
+
+  <div class="Our-Profile" id="profile">
+    <h2 class="Our-Profile-title">Our Profile as a Company revolving around web development and creating apps for
+      companies around the world.<br>We hope that our company can serve positive purpose to the environment and
+      customers.
+    </h2>
+    <hr class="Vision-line">Our Company Vision
+    <p class="Our-Profile-vision">To be a leading global technology company that empowers businesses and individuals
+      through innovative software solutions, fostering growth, efficiency, and connectivity in an ever-evolving digital
+      landscape.</p>
+    <hr class="Mission-line">Our Company Mission
+    <p class="Our-Profile-mission">To deliver high-quality, user-friendly software solutions that meet the needs of our
+      clients and contribute to their success.</p>
+
+    <div class="Headquarters" id="portofolio">
+      <h2 class="Headquarters-title">Our Headquarters</h2>
+      <hr class="line">
+
+      <div class="container">
+        <div class="img-container">
+          <div class="hq-item">
+            <img class="img-headquarters" src="img/2bd1f8ae-bcaf-4905-a6f3-25b00858e438.jpeg" alt="headquarters 1">
+            <div class="hq-caption">
+              Porsche HQ
+            </div>
+          </div>
+
+          <div class="hq-item">
+            <img class="img-headquarters" src="img/96bce3c6-b8f4-49e3-adb3-31ed4ad13eda.jpeg" alt="headquarters 2">
+            <div class="hq-caption">
+              Harim HQ
+            </div>
+          </div>
+
+          <div class="hq-item">
+            <img class="img-headquarters" src="img/Architecture Vision (@architecturevision) posted….jpeg"
+              alt="Headquarters 3">
+            <div class="hq-caption">
+              Soccer Stadium
+            </div>
+          </div>
+
+          <div class="hq-item">
+            <img class="img-headquarters" src="img/The new Microsoft company headquarters in….jpeg" alt="Microsoft">
+            <div class="hq-caption">
+              Microsoft HQ
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact" id="contact">
+      <h2 class="contact-title">Contact Us</h2>
+      <div class="form-result-wrapper" style="display:flex; gap:30px;">
+
+        <form id="contact-form" class="contact-form" onsubmit="showResult(event)">
+          <label for="name">Name:</label>
+          <input id="name" class="input-field" type="text" placeholder="Your Name" required>
+
+          <label for="email">Email:</label>
+          <input id="email" class="input-field" type="email" placeholder="Your Email" required>
+
+          <label for="gender">Gender:</label>
+          <select id="gender" class="input-field" required>
+            <option value="">Select Gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+          </select>
+
+          <label for="date">Date:</label>
+          <input id="date" class="input-field" type="date" required>
+
+          <label for="user-message">Message:</label>
+          <textarea id="user-message" class="input-field" placeholder="Your Message" required></textarea>
+
+          <button id="submit-button" class="submit">Send Message</button>
+        </form>
+
+        <div id="form-result" style="flex:1; border:1px solid #ccc; padding:15px; border-radius:8px; margin-left:20px;">
+          <h3>Output</h3>
+          <p><strong>Name:</strong> <span id="result-name">-</span></p>
+          <p><strong>Email:</strong> <span id="result-email">-</span></p>
+          <p><strong>Gender:</strong> <span id="result-gender">-</span></p>
+          <p><strong>Date:</strong> <span id="result-date">-</span></p>
+          <p><strong>Message:</strong> <span id="result-message">-</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p class="footer-text">© Owned by Nyaharo. All rights reserved.</p>
+    </div>
+
+    <script src="code.js"></script>
+</body>
+
+</html>
